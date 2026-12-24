@@ -1,0 +1,20 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "xtremeplayzgd.show-level-password",
+	"name": "Show Level Password",
+	"version": "v1.0.0",
+	"developer": "XtremePlayzGD",
+	"description": "Shows the level password.",
+	"repository": "https://github.com/xtremeplaysgd-bit/Show-Level-Password",
+	"resources": {
+		"sprites": [
+			"res/ButtonSprite.png"
+		]
+	}
+}
